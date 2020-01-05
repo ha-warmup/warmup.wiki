@@ -1,6 +1,6 @@
 Welcome to the warmup wiki!
 
-This software is derived from https://github.com/alex-0103/warmup4IE
+This software is derived from https://github.com/alex-0103/warmup4IE that was inspired by https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy
 
 There are 3 different forms:
 
