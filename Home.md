@@ -12,3 +12,6 @@ The Warmup 4IE series thermostat may be registered with a cloud service
 using it's Device Number, based on its MAC Address. 
 The cloud service may be accessed at https://my.warmup.com 
 and there are Apple and Google apps called `MyHeating by Warmup`
+
+The vendor's product support page for the 4IE is https://warmupedia.warmup.com/products/4ie-smart-wifi-thermostat/
+
