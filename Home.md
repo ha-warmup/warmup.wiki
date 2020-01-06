@@ -1,5 +1,11 @@
 Welcome to the warmup wiki!
 
+Check out what pages are here, look on the right-hand side menu.
+
+We'll put a more friendly home page here eventually, but for now...
+
+## Architectural introduction
+
 This software is derived from https://github.com/alex-0103/warmup4IE that was inspired by https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy
 
 There are 3 different forms:
@@ -15,7 +21,7 @@ and there are Apple and Google apps called `MyHeating by Warmup`
 
 The vendor's product support page for the 4IE is https://warmupedia.warmup.com/products/4ie-smart-wifi-thermostat/
 
-## warmup4ie pypi package
+### warmup4ie pypi package
 
 As of 6 Jan 2020:
 
