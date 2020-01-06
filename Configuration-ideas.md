@@ -33,3 +33,5 @@ views:
       - type: thermostat
         entity: climate.myroomname
 ```
+[[images/lovelace-thermostat-card.png]]
+[[images/lovelace-thermostat-detail-dialog.png]]
