@@ -72,6 +72,8 @@ and an initial [scaffold has been generated]() to investigate the next steps.
 
 We need to understand how we will be informed of potentially breaking changes by the upstream developers
 
+You may be interested to read about [how the terminology in HA has shifted] and also bear in mind [the impact of 'Simple Mode' on integrations](https://developers.home-assistant.io/blog/2019/10/05/simple-mode.html#integration-requirements) in the future.
+
 ### warmup4ie pypi package
 
 As of 6 Jan 2020:
