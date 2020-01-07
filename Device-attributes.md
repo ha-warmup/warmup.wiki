@@ -28,3 +28,7 @@ room_mode | |  prog
 heating_target | |  floor | should be either `air` or `floor` depending on the `Heating target` option chosen in the `Heating preference` box of Room Settings in the web interface
 friendly_name | |  Kitchen
 supported_features | |  17
+
+## Climate Entity docs
+
+For reference please see the [Climate Entity in the HA developer docs](https://developers.home-assistant.io/docs/en/entity_climate.html) for a list of all the Properties and Methods expected or available for entities in the Climate domain.
