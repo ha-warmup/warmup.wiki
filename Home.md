@@ -91,3 +91,5 @@ We should evaluate:
 * how important a core python package is to any wider community, 
 * how much commonality there would be between implementations for different environments
 * and whether to apply the effort into developing and maintaining it
+
+**Update**: If we are to develop a formal Integration for Home Assistant then we **MUST** `move the protocol specific code API code into a standalone Python library and publish it to PyPI` [because *'thems is the rules'*](https://developers.home-assistant.io/docs/en/api_lib_index.html)
