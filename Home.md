@@ -39,6 +39,8 @@ but perhaps the HA community will give some idea about how widely their products
 
 # About the software
 
+_(This might be starting to turn into a roadmap already)_
+
 ## Architectural introduction
 
 There are (or will be) 3 different forms of this software:
@@ -54,9 +56,13 @@ that was inspired by https://github.com/alyc100/SmartThingsPublic/blob/master/de
 
 ### Custom Component
 
-This is the way this current project operates, because it is simplest for the user to perform the integration themselves. 
+This is the way this current project operates, because it is simplest for us 
+if the user has to perform the installation themselves. 
 
-We should consider what might be involved in incorporating this project into HACS
+#### HACS inclusion?
+
+We should consider what might be involved in incorporating this project into [HACS](https://hacs.xyz/docs/publish/integration)
+although there is a risk that this would detract from full integration as below.
 
 ### HA Integrated Component
 
