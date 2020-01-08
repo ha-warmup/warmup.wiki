@@ -17,19 +17,19 @@ floor_temperature | |  24 | Current measurement from Floor probe wired between d
 air_temperature | |  21.5 | Current measurement from Air probe contained inside device 
 away_temperature | |  16 | This is set during programming as the `Setback Temperature` and is the target temperature for when the heating is not turned on. It sets the coldest you ever want the room to get even if you're away for a while, e.g. to prevent damage from mould etc 
 comfort_temperature | |  21
-cost | |  0.00
-energy | |  12.13
-fixed_temperature | |  25.5
+cost | |  0.00 | The cost of the units of energy below. This relies on the tariff you enter on the web app Profile / Location / Edit Location button / Energy monitor / tariff cost.
+energy | |  12.13 | The total amount of energy (presumably in kilowatts) used since (when? midnight?)
+fixed_temperature | |  25.5 | Value set when `hvac_mode` was last put into `heat` mode - e.g. by sliding the 'knob' on the lovelace thermostat card
 override_temperature | |  25 | Value set during current or most recent override
 override_duration_mins | |  0 | Number of minutes (set or remaining?) when `run_mode` is `override`
 sleep_temperature | |  18
 run_mode | |  prog | `prog`, `override`, ... ?
 room_mode | |  prog
 heating_target | |  floor | should be either `air` or `floor` depending on the `Heating target` option chosen in the `Heating preference` box of Room Settings in the web interface
-friendly_name | |  Kitchen
+friendly_name | |  Kitchen | set in web app, not sure if this integration allows an override
 supported_features | |  17 | bitwise or of `SUPPORT_TARGET_TEMPERATURE = 1` or `SUPPORT_PRESET_MODE = 16`
 
-NB: the order of this table is the order in which they are presented in the 'States' tab (hassio/developer-tools/state). _Do we have any control over this order?_
+NB: the order of this table is the order in which they are presented in the 'States' tab (hassio/developer-tools/state). _Do we have any control over that order?_
 
 Perhaps we should split this table to group attributes that are:
 
