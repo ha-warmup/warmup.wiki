@@ -15,7 +15,7 @@ preset_mode | |  home
 preset_modes | |  away,home,boost
 floor_temperature | |  24 | Current measurement from Floor probe wired between device and heating element
 air_temperature | |  21.5 | Current measurement from Air probe contained inside device 
-away_temperature | |  18
+away_temperature | |  16 | This is set during programming as the `Setback Temperature` and is the target temperature for when the heating is not turned on. It sets the coldest you ever want the room to get even if you're away for a while, e.g. to prevent damage from mould etc 
 comfort_temperature | |  21
 cost | |  0.00
 energy | |  12.13
