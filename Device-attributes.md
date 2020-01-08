@@ -9,7 +9,7 @@ current_temperature | | 24 | Current measurement from whichever probe is declare
 min_temp | | 18 | This is set at installation as the `Heating Limits` and is either based on presets (Wood, Tile, Laminate etc) or User Defined. It does not vary during operation
 max_temp | | 27 | see min_temp
 target_temp_step | |  0.5
-temperature | |  21 | target temperature currently determined by whichever `run_mode` is active
+temperature | |  21 | target value for `current_temperature`, determined by whichever `run_mode` is active
 hvac_action | |  heating
 preset_mode | |  home
 preset_modes | |  away,home,boost
@@ -21,7 +21,7 @@ cost | |  0.00
 energy | |  12.13
 fixed_temperature | |  25.5
 override_temperature | |  25 | Value set during current or most recent override
-override_duration_mins | |  0 | duration (set or remaining?) when `run_mode` is `override`
+override_duration_mins | |  0 | Number of minutes (set or remaining?) when `run_mode` is `override`
 sleep_temperature | |  18
 run_mode | |  prog | `prog`, `override`, ... ?
 room_mode | |  prog
