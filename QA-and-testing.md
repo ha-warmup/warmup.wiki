@@ -10,3 +10,8 @@ new page, needs developing, for now just a bunch of notes
   * https://developers.home-assistant.io/blog/2019/02/19/the-great-migration.html
 * 
 
+CI test examples:
+
+* `tox -e py37 -- tests/components/your_components`
+* `pylint homeassistant`
+* `pre-commit run flake8 --all-files` 
