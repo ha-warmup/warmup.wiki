@@ -39,59 +39,7 @@ but perhaps the HA community will give some idea about how widely their products
 
 # About the software
 
-_(This might be starting to turn into a roadmap already)_
+For a breakdown of the individual software components, 
+along with information about how 
+see [Architectural-introduction]
 
-## Architectural introduction
-
-There are (or will be) 3 different forms of this software:
-
-* a custom_component called `warmup_cc`
-* a Home Assistant integrated component called `warmup`
-* a Python Package called `warmup4ie`
-
-### Historically
-
-This software is derived from https://github.com/alex-0103/warmup4IE Home Assistant Custom Component 
-that was inspired by https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy SmartThings Integration
-
-### Custom Component
-
-This is the way this current project operates, because it is simplest for us 
-if the user has to perform the installation themselves. 
-
-#### HACS inclusion?
-
-We should consider what might be involved in incorporating this project into [HACS](https://hacs.xyz/docs/publish/integration)
-although there is a risk that this would detract from full integration as below.
-
-### HA Integrated Component
-
-Work has begun to investigate how to do this, 
-based on the Developer Documentation
-and an initial [scaffold has been generated]() to investigate the next steps.
-
-We need to understand how we will be informed of potentially breaking changes by the upstream developers
-
-You may be interested to read about [how the terminology in HA has shifted] and also bear in mind [the impact of 'Simple Mode' on integrations](https://developers.home-assistant.io/blog/2019/10/05/simple-mode.html#integration-requirements) in the future.
-
-### warmup4ie pypi package
-
-As of 6 Jan 2020:
-
-* this package https://pypi.org/project/warmup4ie/ stands at v 1.5 based off @alex0103 repo
-
-The only other python code for Warmup mentioning the 4ie device is:
-
-1. https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy
-2. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
-3. https://github.com/ha-warmup/warmup/blob/master/warmup_cc/warmup4ie/warmup4ie.py
-
-(and 3 has its historical forks going back to alex0103 repo)
-
-We should evaluate:
-
-* how important a core python package is to any wider community, 
-* how much commonality there would be between implementations for different environments
-* and whether to apply the effort into developing and maintaining it
-
-**Update**: If we are to develop a formal Integration for Home Assistant then we **MUST** `move the protocol specific code API code into a standalone Python library and publish it to PyPI` [because *'thems is the rules'*](https://developers.home-assistant.io/docs/en/api_lib_index.html)

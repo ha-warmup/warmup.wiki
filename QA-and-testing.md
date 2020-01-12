@@ -10,6 +10,8 @@ new page, needs developing, for now just a bunch of notes
   * https://developers.home-assistant.io/blog/2019/02/19/the-great-migration.html
 * 
 
+[Tutorial on Python Testing](https://realpython.com/python-testing/) including a comparison of test runners.
+
 CI test examples:
 
 * `tox -e py37 -- tests/components/your_components`

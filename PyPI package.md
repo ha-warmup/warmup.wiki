@@ -1,0 +1,54 @@
+PyPI package
+============
+
+For background on why we need to maintain into the Python Package Index, see the [Architectural introduction].
+
+https://pypi.org/project/warmup4ie/
+
+## Comparing with other projects
+
+... and possible areas of collaboration
+
+The only other python code for Warmup mentioning the 4ie device is:
+
+1. https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy
+2. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
+3. https://github.com/ha-warmup/warmup/blob/master/warmup_cc/warmup4ie/warmup4ie.py
+
+(and 3 has its historical forks going back to alex0103 repo)
+
+We should evaluate:
+
+* how much commonality there already is between these projects
+* how we could increase the likelihood that our code can be reused by other projects implementing features for different platforms
+
+
+## Development
+
+See the [HA Dev Docs guide for how to startucture the Python library for an API](https://developers.home-assistant.io/docs/en/api_lib_index.html)
+
+Although HA has a very narrow window of supported Python releases, we should be mindful of the fact that the API interface code in this library shold be much more flexible, therefore we should only set `Requires-Python` according to code-internal constraints, and not be limited by HA-specific requirements.
+
+## Documentation
+
+We should be mindful of the fact that the PyPI library has a much narrower pupose than the HA Integration, and we should focus the documentaion on what is in that code, and what might be useful to other developers who might build off this package. 
+
+We should start off with the [Guide to PyPI-friendly ReadMes](https://packaging.python.org/guides/making-a-pypi-friendly-readme/). We maybe do not need to worry just yet about [publishing help to 'ReadTheDocs'](https://packaging.python.org/tutorials/creating-documentation/)
+
+## Testing 
+
+One of the complications of testing is that the main purpose of the code is to interact with an API that requires authentication. For manual testing a specific tester can use their own credentials, if the have an account. However because these effective ly allow control of a device in that persons home, it would not be recommended to publish these credentials for others to use. Therefore autmated testing could be difficult to acheive, unless perhaps we could ask the vendor to provide access to simulated devicespurely for test purposes.
+
+## Releases
+
+The Project Owner on PyPI can add collaborators who may then upload releases. Accounts on PyPI support two factor authentication for additional security. 
+
+We should evaluate whether [TestPyPI](https://test.pypi.org/manage/projects/) would only be useful at initial setup of our tools and processes, or whether it has features that might be useful at each release. See the [guide](https://packaging.python.org/guides/using-testpypi/)
+
+See a [tutorial on package release](https://realpython.com/pypi-publish-python-package/#publishing-to-pypi)
+
+Later we might decide to [use GitHub Actions to publish the package](https://packaging.python.org/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/)
+
+##  Download statistics
+
+If at any point we wish to view statistics for how many times the PyPi package has been downloaded, we can use a free Google BigQuery account to pull this data from a public dataset as described [here](https://packaging.python.org/guides/analyzing-pypi-package-downloads/)
