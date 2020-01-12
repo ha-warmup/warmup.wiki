@@ -51,4 +51,13 @@ Later we might decide to [use GitHub Actions to publish the package](https://pac
 
 ##  Download statistics
 
-If at any point we wish to view statistics for how many times the PyPi package has been downloaded, we can use a free Google BigQuery account to pull this data from a public dataset as described [here](https://packaging.python.org/guides/analyzing-pypi-package-downloads/)
+If at any point we wish to view statistics for 
+how many times the PyPi package has been downloaded, 
+we can see this at the site 
+https://pepy.tech/project/warmup4ie
+If we were feeling expansive/boastful we could display this 
+automatically on the project ReadMe with a badge. 
+
+For different statistics we could also use a free Google BigQuery account 
+to pull this data from a public dataset as described 
+[here](https://packaging.python.org/guides/analyzing-pypi-package-downloads/)
