@@ -1,6 +1,6 @@
 new page, needs developing, for now just a bunch of notes
 
-
+* HA dev docs [Development Checklist](https://developers.home-assistant.io/docs/en/development_checklist.html)
 * Prerequisites for core integration PR
   * have a look at what came up with alex's [previous PR](https://github.com/home-assistant/home-assistant/pull/21144)
   * we need a documentation PR on the [main doc repo](https://github.com/home-assistant/home-assistant.io) too 
