@@ -22,6 +22,35 @@ We should evaluate:
 * how much commonality there already is between these projects
 * how we could increase the likelihood that our code can be reused by other projects implementing features for different platforms
 
+#### warmup-4ie.groovy
+
+The first third of the code is for frontend, 
+the middle is some local logic, 
+the API related code is towards the end. 
+The following methods communicate with the device API:
+
+* setHeatingSetpoint(temp)
+* setThermostatMode(mode)
+* poll()
+
+The code does not seem overly mature in comparison with 
+warmup4ie.py and has not been updated since Oct 2018
+
+
+### pyWarmup
+
+Although it was only first committed to github in Dec 2019, 
+this seems like a reasonably well-developed python project, 
+including some code cleaning, error-handling, tests, setup. 
+It is clear and well-structured, 
+and although it lacks many of the properties that have been 
+added to warmup4ie in v0.1.6, there may be some aspects
+of this code that could compliment what we have already. 
+
+It was 'heavily inspired by' the previously released warmup4ie
+so it might also be worth looking for opportunities to collaborate, 
+especially if the goal is a PyPI package that can be used more widely than only HA.
+
 
 ## Development
 
