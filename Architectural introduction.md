@@ -42,7 +42,7 @@ As of 12 Jan 2020 the latest release in https://pypi.org/project/warmup4ie/ is v
 
 At some point we may need to switch to publish this from our own repo under this team account.
 
-For further information on our Wamup PyPi package see [PyPI-package]
+For further information on our Warmup PyPi package see [[PyPI package]]
 
 ## Common elements
 

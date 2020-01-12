@@ -40,6 +40,6 @@ but perhaps the HA community will give some idea about how widely their products
 # About the software
 
 For a breakdown of the individual software components, 
-along with information about how 
-see [Architectural-introduction]
+along with information about the improvements we are planning, 
+see [[Architectural introduction]]
 

@@ -1,7 +1,7 @@
 PyPI package
 ============
 
-For background on why we need to maintain into the Python Package Index, see the [Architectural introduction].
+For background on why we need to maintain into the Python Package Index, see the [[Architectural introduction]].
 
 https://pypi.org/project/warmup4ie/
 
