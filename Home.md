@@ -1,8 +1,16 @@
-Welcome to the warmup wiki!
+These wiki pages are to share knowledge amongst users developers 
+and users of the Warmup Custom Component for Home Assistant.
 
-Check out what pages are here, look on the right-hand side menu.
+On the right or the end of this page you should see links to other pages to check out.
 
-We'll put a more friendly home page here eventually, but for now...
+# Using this project
+
+The basic steps of installing and configuring this 
+custom component are shown in the Readme on the main Code page. 
+
+If you want more ideas about ways to configure the component, 
+have a look at [[Configuration ideas]].
+
 
 # About the devices
 
