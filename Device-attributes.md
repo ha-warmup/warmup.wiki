@@ -21,7 +21,7 @@ cost | |  0.00 | The cost of the units of energy below. This relies on the tarif
 energy | |  12.13 | The total amount of energy (presumably in kilowatts) used since (when? midnight?)
 fixed_temperature | |  25.5 | Value set when `hvac_mode` was last put into `heat` mode - e.g. by sliding the 'knob' on the lovelace thermostat card
 override_temperature | |  25 | Value set during current or most recent override
-override_duration_mins | |  0 | Number of minutes (set or remaining?) when `run_mode` is `override`
+override_duration_mins | |  0 | Number of minutes remaining, when `run_mode` is `override`. `9999` means `until next period`
 sleep_temperature | |  18
 run_mode | |  prog | `prog`, `override`, ... ?
 room_mode | |  prog
