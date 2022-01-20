@@ -21,6 +21,33 @@ sensors:
         # specifying unit_of_measurement helps HA localise readings (e.g. convert to Fahrenheit on your display)
 ```
 
+### Alternative configuration
+
+If you have issues getting that working, then perhaps this configuration, [suggested by @tboothman](https://github.com/ha-warmup/warmup/issues/34), and using the state_attr function, might help you
+
+#### sensors.yaml:
+
+```
+platform: template
+sensors:
+  temperature_kitchen_air:
+    friendly_name_template: "{{ state_attr('climate.kitchen', 'friendly_name') }} Air Temperature"
+    value_template: "{{ state_attr('climate.kitchen', 'air_temperature') }}"
+    unit_of_measurement: "°C"
+  temperature_kitchen_floor:
+    friendly_name_template: "{{ state_attr('climate.kitchen', 'friendly_name') }} Floor Temperature"
+    value_template: "{{ state_attr('climate.kitchen', 'floor_temperature') }}"
+    unit_of_measurement: "°C"
+```
+
+### configuration.yaml:
+
+include the line:
+
+```
+sensor: !include sensors.yaml
+```
+
 ## Lovelace Thermostat card
 
 This is an easy way to get rich features out of the interface, however this warmup implementation does not 
