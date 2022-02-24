@@ -17,8 +17,8 @@ floor_temperature | |  24 | Current measurement from Floor probe wired between d
 air_temperature | |  21.5 | Current measurement from Air probe contained inside device 
 away_temperature | |  16 | This is set during programming as the `Setback Temperature` and is the target temperature for when the heating is not turned on. It sets the coldest you ever want the room to get even if you're away for a while, e.g. to prevent damage from mould etc 
 comfort_temperature | |  21
-cost | |  0.00 | The cost of the units of energy below. This relies on the tariff you enter on the web app Profile / Location / Edit Location button / Energy monitor / tariff cost.
-energy | |  12.13 | The total amount of energy (presumably in kilowatts) used since (when? midnight?)
+cost | |  0.00 | The cost of the units of energy (see energy below) used since midnight UTC. This relies on the tariff you enter on the web app Profile / Location / Edit Location button / Energy monitor / tariff cost.
+energy | |  12.13 | The total amount of energy (presumably in kilowatt hours) used since midnight UTC. Value resets to zero at midnight UTC. 
 fixed_temperature | |  25.5 | Value set when `hvac_mode` was last put into `heat` mode - e.g. by sliding the 'knob' on the lovelace thermostat card
 override_temperature | |  25 | Value set during current or most recent override
 override_duration_mins | |  0 | Number of minutes remaining, when `run_mode` is `override`. `9999` means `until next period`
