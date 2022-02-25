@@ -10,8 +10,8 @@ min_temp | | 18 | This is set at installation as the `Heating Limits` and is eit
 max_temp | | 27 | see min_temp
 target_temp_step | |  0.5
 temperature | |  21 | Current thermostat _temperature set point_, i.e. the target temperature the thermostat is currently set to maintain, as determined by determined by whichever `run_mode` is active and the schedule programmed. Home Assistant will localize to Fahrenheit on installations set to Imperial units. See `current_temperature`for the current temperature reading from the thermostat's sensor.
-hvac_action | |  Should reflect the current state of the heating system, `heating` when the system is energized to produce heat, `idle` when the thermostat's set point temperature has been achieved. Note: There is currently a bug that action is always set to `heating` so it appears to Home Assistant that the system is always running.
-preset_mode | |  Set to one of the `preset_modes` such as `home` or `away` to indicate which settings the thermostat is following.
+hvac_action | |  heating | Should reflect the current state of the heating system, `heating` when the system is energized to produce heat, `idle` when the thermostat's set point temperature has been achieved. Note: There is currently a bug that action is always set to `heating` so it appears to Home Assistant that the system is always running.
+preset_mode | |  home | Set to one of the `preset_modes` such as `home` or `away` to indicate which settings the thermostat is following.
 preset_modes | |  away,home,boost
 floor_temperature | |  24 | Current measurement from Floor probe wired between device and heating element. This value is not currently localized in Home Assistant, this is may be a bug given that `temperature` and `current temperature` are localized.
 air_temperature | |  21.5 | Current measurement for air temperature based on the sensor contained inside the thermostat. This value is not currently localized in Home Assistant, this is may be a bug given that `temperature` and `current temperature` are localized.
@@ -23,8 +23,8 @@ fixed_temperature | |  25.5 | Value set when `hvac_mode` was last put into `heat
 override_temperature | |  25 | Value set during current or most recent override
 override_duration_mins | |  0 | Number of minutes remaining, when `run_mode` is `override`. `9999` means `until next period`
 sleep_temperature | |  18
-run_mode | |  prog | `prog`, `override`, ... ?
-room_mode | |  prog
+run_mode | |  prog | `prog`, `fixed`, `override`, ... ?
+room_mode | |  prog | `prog`, `fixed`, `override`, ... ?
 heating_target | |  floor | should be either `air` or `floor` depending on the `Heating target` option chosen in the `Heating preference` box of Room Settings in the web interface
 friendly_name | |  Kitchen | set in web app, not sure if this integration allows an override
 supported_features | |  17 | bitwise or of `SUPPORT_TARGET_TEMPERATURE = 1` or `SUPPORT_PRESET_MODE = 16`
