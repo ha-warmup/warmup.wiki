@@ -5,16 +5,16 @@ Where possible we will identify features that originate from the vendor api, and
 Attribute Name | Type | Example | Characteristics
 --- | --- | --- | ---
 hvac_modes | | heat,auto,off | 
-current_temperature | | 24 | Current measurement from whichever probe is declared as `heating_target` - should be identical value to either `floor_temparature` or `air_temperature`
+current_temperature | | 24 | Current measurement from whichever probe is declared as `heating_target` - should be identical value to either `floor_temparature` or `air_temperature`. Home Assistant will localize to Fahrenheit on installations set to Imperial units.
 min_temp | | 18 | This is set at installation as the `Heating Limits` and is either based on presets (Wood, Tile, Laminate etc) or User Defined. It does not vary during operation
 max_temp | | 27 | see min_temp
 target_temp_step | |  0.5
-temperature | |  21 | target value for `current_temperature`, determined by whichever `run_mode` is active
-hvac_action | |  heating
-preset_mode | |  home
+temperature | |  21 | Current thermostat _temperature set point_, i.e. the target temperature the thermostat is currently set to maintain, as determined by determined by whichever `run_mode` is active and the schedule programmed. Home Assistant will localize to Fahrenheit on installations set to Imperial units. See `current_temperature`for the current temperature reading from the thermostat's sensor.
+hvac_action | |  Should reflect the current state of the heating system, `heating` when the system is energized to produce heat, `idle` when the thermostat's set point temperature has been achieved. Note: There is currently a bug that action is always set to `heating` so it appears to Home Assistant that the system is always running.
+preset_mode | |  Set to one of the `preset_modes` such as `home` or `away` to indicate which settings the thermostat is following.
 preset_modes | |  away,home,boost
-floor_temperature | |  24 | Current measurement from Floor probe wired between device and heating element
-air_temperature | |  21.5 | Current measurement from Air probe contained inside device 
+floor_temperature | |  24 | Current measurement from Floor probe wired between device and heating element. This value is not currently localized in Home Assistant, this is may be a bug given that `temperature` and `current temperature` are localized.
+air_temperature | |  21.5 | Current measurement for air temperature based on the sensor contained inside the thermostat. This value is not currently localized in Home Assistant, this is may be a bug given that `temperature` and `current temperature` are localized.
 away_temperature | |  16 | This is set during programming as the `Setback Temperature` and is the target temperature for when the heating is not turned on. It sets the coldest you ever want the room to get even if you're away for a while, e.g. to prevent damage from mould etc 
 comfort_temperature | |  21
 cost | |  0.00 | The cost of the units of energy (see energy below) used since midnight UTC. This relies on the tariff you enter on the web app Profile / Location / Edit Location button / Energy monitor / tariff cost.
