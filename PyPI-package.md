@@ -9,16 +9,21 @@ https://pypi.org/project/warmup4ie/
 
 ... and possible areas of collaboration
 
-The only other python code I have found mentioning Warmup Plc devices is:
-
-1. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
-
 We should evaluate:
 
 * how much commonality there already is between these projects
 * how we could increase the likelihood that our code can be reused by other projects implementing features for different platforms
 
+Looking for other python code, mentioning Warmup Plc devices, I have found:
+
+1. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
+
+which is part of the project behind the pywarmup package
+
 ### pyWarmup
+
+* Package: https://pypi.org/project/pywarmup/
+* Source: https://github.com/lkollar/pywarmup
 
 Although it was only first committed to github in Dec 2019, 
 this seems like a reasonably well-developed python project, 
@@ -28,10 +33,11 @@ and although it lacks many of the properties that have been
 added to warmup4ie in v0.1.6, there may be some aspects
 of this code that could compliment what we have already. 
 
+It has a single developer and has had one minor release, in 2022, since it was created.
+
 It was 'heavily inspired by' the previously released warmup4ie
 so it might also be worth looking for opportunities to collaborate, 
 especially if the goal is a PyPI package that can be used more widely than only HA.
-
 
 ### Other languages
 
