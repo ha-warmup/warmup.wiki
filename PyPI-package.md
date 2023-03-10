@@ -9,33 +9,14 @@ https://pypi.org/project/warmup4ie/
 
 ... and possible areas of collaboration
 
-The only other python code for Warmup mentioning the 4ie device is:
+The only other python code I have found mentioning Warmup Plc devices is:
 
-1. https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy
-2. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
-3. https://github.com/ha-warmup/warmup/blob/master/warmup_cc/warmup4ie/warmup4ie.py
-
-(and 3 has its historical forks going back to alex0103 repo)
+1. https://github.com/lkollar/pywarmup/blob/master/src/pywarmup/api.py
 
 We should evaluate:
 
 * how much commonality there already is between these projects
 * how we could increase the likelihood that our code can be reused by other projects implementing features for different platforms
-
-#### warmup-4ie.groovy
-
-The first third of the code is for frontend, 
-the middle is some local logic, 
-the API related code is towards the end. 
-The following methods communicate with the device API:
-
-* setHeatingSetpoint(temp)
-* setThermostatMode(mode)
-* poll()
-
-The code does not seem overly mature in comparison with 
-warmup4ie.py and has not been updated since Oct 2018
-
 
 ### pyWarmup
 
@@ -52,9 +33,40 @@ so it might also be worth looking for opportunities to collaborate,
 especially if the goal is a PyPI package that can be used more widely than only HA.
 
 
+### Other languages
+
+#### org.openhab.binding.warmup in Java
+
+https://github.com/openhab/openhab-addons/tree/main/bundles/org.openhab.binding.warmup
+
+This appears to be a currently supported integration for Warmup devices, but is written in Java.
+
+#### warmup-4ie.groovy
+
+This is code that inspired [\@alex0103](https://github.com/alex-0103)'s [Python Package](https://github.com/alex-0103/warmup4IE), written in the Java-like Apache Groovy language. It would appear that SmartThings have obsoleted these types of integration, and I can find nothing newer serving Warmup.
+
+<https://github.com/alyc100/SmartThingsPublic/blob/master/devicetypes/alyc100/warmup-4ie.src/warmup-4ie.groovy>
+
+The first third of the code is for frontend, 
+the middle is some local logic, 
+the API related code is towards the end. 
+The following methods communicate with the device API:
+
+* setHeatingSetpoint(temp)
+* setThermostatMode(mode)
+* poll()
+
+The code does not seem overly mature in comparison with 
+warmup4ie.py and has not been updated since Oct 2018
+
+
+### Other integrations
+
+[Warmup Plc mention integrations](https://www.warmup.co.uk/underfloor-heating/questions/connecting-to-other-services/home-automation-systems-4ie-compatible) for Crestron, [Control4](https://janustechnology.co.uk/products/drivers/manufacturer/warmup/warmup-4ie-driver-for-control4/), [IFTTT](https://ifttt.com/warmup_smart_thermostat), and a [skill for Alexa](https://www.amazon.co.uk/Warmup-Plc-4iE/dp/B07G9F7P4Q).
+
 ## Development
 
-See the [HA Dev Docs guide for how to startucture the Python library for an API](https://developers.home-assistant.io/docs/en/api_lib_index.html)
+See the [HA Dev Docs guide for how to structure the Python library for an API](https://developers.home-assistant.io/docs/en/api_lib_index.html)
 
 Although HA has a very narrow window of supported Python releases, we should be mindful of the fact that the API interface code in this library shold be much more flexible, therefore we should only set `Requires-Python` according to code-internal constraints, and not be limited by HA-specific requirements.
 
